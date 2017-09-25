@@ -58,7 +58,7 @@ SpriteStudio Ver.6用のショートカットキーカスタマイズツール�
 - SpriteStudio Ver.5との共存について  
 SpriteStudio Ver6.0で作成したSsKeyBindings.xmlをSpriteStudio Ver5.8で読み込むと、ファイルが壊れる現象が確認されています。  
 こちらの対応はSpriteStudio Ver6.1で対応を予定しております。  
-Ver.5Ver6を共用する場合、SsKeyBindings.xml内の日本語の部分を削除してください。  
+Ver.5Ver6を共用する場合、SsKeyBindings.xml内の日本語の部分を削除してからVer.5を起動してください。  
 
 ## <a name="limitatin">制限事項
 - キー単体の指定が有効なのは、カテゴリが「フレームコントロールウィンドウ」などの「～ウィンドウ」固有のコマンドに限られます。  
