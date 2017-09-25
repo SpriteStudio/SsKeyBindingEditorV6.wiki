@@ -55,6 +55,11 @@ SpriteStudio Ver.6用のショートカットキーカスタマイズツール�
 - ツールのフォルダにあるファイルを編集、削除しないでください。  
   SsStringTable.ja.dat、SsStringTable.en.datはツールの起動に必要なファイルです。編集、削除をしないでください。  
 
+- SpriteStudio Ver.5との共存について  
+SpriteStudio Ver6.0で作成したSsKeyBindings.xmlをSpriteStudio Ver5.8で読み込むと、ファイルが壊れる現象が確認されています。  
+こちらの対応はSpriteStudio Ver6.1で対応を予定しております。  
+Ver.5Ver6を共用する場合、SsKeyBindings.xml内の日本語の部分を削除してください。  
+
 ## <a name="limitatin">制限事項
 - キー単体の指定が有効なのは、カテゴリが「フレームコントロールウィンドウ」などの「～ウィンドウ」固有のコマンドに限られます。  
   例えば「編集」カテゴリにある「コピー」に”C”キー単体を、「元に戻す」に”Z"キー単体を割り当てるようなことはできません。  
