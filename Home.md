@@ -25,9 +25,9 @@ SpriteStudio Ver.6用のショートカットキーカスタマイズツール�
 - リポジトリの Tools フォルダの下の SsKeyBindingEditor.zip が実行ファイルのアーカイブです。  
  以下からダウンロードして下さい。  
   - Windows版  
- [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditor/blob/master/Tools/SsKeyBindingEditor.zip?raw=true)  
+ [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditorV6/blob/master/Tools/win/SsKeyBindingEditorV6_Setup.exe?raw=true)  
   - Mac版  
- [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditor/blob/master/Tools/SsKeyBindingEditor_Mac.zip?raw=true)  
+  準備中です。  
 
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
