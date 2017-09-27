@@ -15,7 +15,7 @@ SpriteStudio Ver.6用のショートカットキーカスタマイズツール�
 [SpriteStudio Ver.5用のSsKeyBindingEditorはこちらを参照してください。](https://github.com/SpriteStudio/SsKeyBindingEditor)  
   
 - SpriteStudioに対応したバージョン  
- - Ver1.0.0：SpriteStudio Ver.6.0.0に対応  
+  - Ver1.0.0：SpriteStudio Ver.6.0.0に対応  
   
 - 免責事項  
 本ソフトウェアはベータ版であり、動作検証、評価を目的として配布しているため、何らかの不具合が含まれている可能性があることをご了承いただいた上で、ご利用いただきますようお願い致します。  
