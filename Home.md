@@ -31,9 +31,9 @@ SpriteStudio Ver.6用のショートカットキーカスタマイズツール�
 
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
-  Windows版	：10  
+  Windows版	：Windows10  
 
-  Mac版	：10.11.1  
+  Mac版	：  
   アプリケーションに入れずに解凍したフォルダのままお使いください。  
 
 ## <a name="procedure">使い方  
