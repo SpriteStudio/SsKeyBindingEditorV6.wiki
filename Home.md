@@ -22,7 +22,7 @@ SpriteStudio Ver.6用のショートカットキーカスタマイズツール�
 予期しない不具合を含んでいる可能性がありますので、事前にデータのバックアップを取得するなど、ユーザー様の責任においてご利用ください。 ベータ版を利用することで発生したユーザー様の損害については、ウェブテクノロジは一切の責任を負いません。
 
 ## <a name="acquisition">取得方法
-- リポジトリの Tools フォルダの下の SsKeyBindingEditor.zip が実行ファイルのアーカイブです。  
+- リポジトリの Tools フォルダの下の SsKeyBindingEditorV6_Setup.exe が実行ファイルのアーカイブです。  
  以下からダウンロードして下さい。  
   - Windows版  
  [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditorV6/blob/master/Tools/win/SsKeyBindingEditorV6_Setup.exe?raw=true)  
@@ -31,7 +31,7 @@ SpriteStudio Ver.6用のショートカットキーカスタマイズツール�
 
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
-  Windows版	：7、8.1  
+  Windows版	：10  
 
   Mac版	：10.11.1  
   アプリケーションに入れずに解凍したフォルダのままお使いください。  
@@ -54,11 +54,6 @@ SpriteStudio Ver.6用のショートカットキーカスタマイズツール�
 
 - ツールのフォルダにあるファイルを編集、削除しないでください。  
   SsStringTable.ja.dat、SsStringTable.en.datはツールの起動に必要なファイルです。編集、削除をしないでください。  
-
-- SpriteStudio Ver.5との共存について  
-SpriteStudio Ver6.0で作成したSsKeyBindings.xmlをSpriteStudio Ver5.8で読み込むと、ファイルが壊れる現象が確認されています。  
-こちらの対応はSpriteStudio Ver6.1で対応を予定しております。  
-Ver.5Ver6を共用する場合、SsKeyBindings.xml内の日本語の部分を削除してからVer.5を起動してください。  
 
 ## <a name="limitatin">制限事項
 - キー単体の指定が有効なのは、カテゴリが「フレームコントロールウィンドウ」などの「～ウィンドウ」固有のコマンドに限られます。  
