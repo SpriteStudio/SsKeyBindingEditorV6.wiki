@@ -38,7 +38,7 @@ SpriteStudio Ver.6用のショートカットキーカスタマイズツール�
 
 ## <a name="procedure">使い方  
 - **ご注意：ショートカット設定ファイルを作るためにログインユーザー毎に一度 SpriteStudio Ver.6を起動する必要があります。**  
-[OPTPiX Help Center - SsKeyBindingEditor でショートカットキーを設定する](http://www.webtech.co.jp/help/ja/spritestudio/guide/tool/sskeybindingeditor/)を参照してください。  
+[OPTPiX Help Center - SsKeyBindingEditorV6　ショートカットキーを編集](http://www.webtech.co.jp/help/ja/spritestudio/guide/tool/sskeybindingeditorv6/)を参照してください。  
 
 ## <a name="osshortcut">OS固有の操作一覧  
 
