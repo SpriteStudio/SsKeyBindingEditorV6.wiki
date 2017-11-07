@@ -27,14 +27,13 @@ SpriteStudio Ver.6用のショートカットキーカスタマイズツール�
   - Windows版  
  [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditorV6/blob/master/Tools/win/SsKeyBindingEditorV6_Setup.exe?raw=true)  
   - Mac版  
-  準備中です。  
+ [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditorV6/blob/master/Tools/mac/SsKeyBindingEditorV6_Setup.pkg?raw=true)
 
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
   Windows版	：Windows10  
 
-  Mac版	：  
-  ただいま準備中です。  
+  Mac版	：Sierra(10.12)
 
 ## <a name="procedure">使い方  
 - **ご注意：ショートカット設定ファイルを作るためにログインユーザー毎に一度 SpriteStudio Ver.6を起動する必要があります。**  
