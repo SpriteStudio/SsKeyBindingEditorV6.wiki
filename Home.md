@@ -22,7 +22,7 @@ SpriteStudio Ver.6用のショートカットキーカスタマイズツール�
 予期しない不具合を含んでいる可能性がありますので、事前にデータのバックアップを取得するなど、ユーザー様の責任においてご利用ください。 ベータ版を利用することで発生したユーザー様の損害については、ウェブテクノロジは一切の責任を負いません。
 
 ## <a name="acquisition">取得方法
-- リポジトリの Tools フォルダの下の SsKeyBindingEditorV6_Setup.exe が実行ファイルのアーカイブです。  
+- リポジトリの Tools フォルダの下にインストーラーがあります。  
  以下からダウンロードして下さい。  
   - Windows版  
  [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditorV6/blob/master/Tools/win/SsKeyBindingEditorV6_Setup.exe?raw=true)  
