@@ -9,7 +9,7 @@
 
 ## <a name="summary">概要  
 - SsKeyBindingEditorV6とは  
-SpriteStudio Ver.6用のショートカットキーカスタマイズツールです。  
+SpriteStudio Ver.6.x用のショートカットキーカスタマイズツールです。  
 ショートカットキーのアサイン変更や、どのようなショートカットがあるのかを把握する事ができます。  
 これらを使いやすいようにカスタマイズしていただく事で作業の効率化が期待できます。  
 [SpriteStudio Ver.5用のSsKeyBindingEditorはこちらを参照してください。](https://github.com/SpriteStudio/SsKeyBindingEditor)  
@@ -28,6 +28,9 @@ SpriteStudio Ver.6用のショートカットキーカスタマイズツール�
  [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditorV6/blob/master/Tools/mac/SsKeyBindingEditorV6_Setup.pkg?raw=true)
 
 ## <a name="behavior">動作を確認している環境  
+- 対応しているSpriteStudioのバージョン  
+  Ver 6.1.0
+
 - 動作を確認しているOSのバージョン  
   Windows版	：Windows10  
 
