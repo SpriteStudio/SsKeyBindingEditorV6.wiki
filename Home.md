@@ -1,6 +1,6 @@
 ========================================================
 
-# SsKeyBindingEditorV6 v1.0.0
+# SsKeyBindingEditorV6 v1.0.1
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -29,7 +29,7 @@ SpriteStudio Ver.6.x用のショートカットキーカスタマイズツール
 
 ## <a name="behavior">動作を確認している環境  
 - 対応しているSpriteStudioのバージョン  
-  Ver 6.1.0
+  Ver 6.2.0
 
 - 動作を確認しているOSのバージョン  
   Windows版	：Windows10  
