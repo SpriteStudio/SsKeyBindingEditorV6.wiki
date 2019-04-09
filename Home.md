@@ -5,7 +5,7 @@
   Copyright(C) Web Technology Corp. All rights reserved.
 
 ========================================================
-![画像](https://github.com/SpriteStudio/SsKeyBindingEditorV6/blob/master/image/icon.png)
+![画像](https://github.com/SpriteStudio/PSDtoSS6/blob/master/gui/images/icon.png)
 
 ## <a name="summary">概要  
 - SsKeyBindingEditorV6とは  
