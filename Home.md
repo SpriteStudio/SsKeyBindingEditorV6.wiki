@@ -1,11 +1,11 @@
 ========================================================
 
-# SsKeyBindingEditorV6 v1.0.1
+# SsKeyBindingEditorV6 v1.1.0.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
 ========================================================
-![画像](https://github.com/SpriteStudio/PSDtoSS6/blob/master/image/icon.png)
+![画像](https://github.com/SpriteStudio/SsKeyBindingEditorV6/blob/master/image/icon.png)
 
 ## <a name="summary">概要  
 - SsKeyBindingEditorV6とは  
@@ -19,13 +19,8 @@ SpriteStudio Ver.6.x用のショートカットキーカスタマイズツール
 本ソフトウェアはベータ版であり、動作検証、評価を目的として配布しているため、何らかの不具合が含まれている可能性があることをご了承いただいた上で、ご利用いただきますようお願い致します。  
 予期しない不具合を含んでいる可能性がありますので、事前にデータのバックアップを取得するなど、ユーザー様の責任においてご利用ください。 ベータ版を利用することで発生したユーザー様の損害については、ウェブテクノロジは一切の責任を負いません。
 
-## <a name="acquisition">取得方法
-- リポジトリの Tools フォルダの下にインストーラーがあります。  
- 以下からダウンロードして下さい。  
-  - Windows版  
- [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditorV6/blob/master/Tools/win/SsKeyBindingEditorV6_Setup.exe?raw=true)  
-  - Mac版  
- [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditorV6/blob/master/Tools/mac/SsKeyBindingEditorV6_Setup.pkg?raw=true)
+## <a name="acquisition">ダウンロード
+[こちら](https://github.com/SpriteStudio/SsKeyBindingEditorV6/releases)からダウンロードして下さい。  
 
 ## <a name="behavior">動作を確認している環境  
 - 対応しているSpriteStudioのバージョン  
@@ -82,7 +77,7 @@ SpriteStudio Ver.6.x用のショートカットキーカスタマイズツール
 - 投稿する  
 Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し、Leave a comment に詳細を記入します。  
 [Submit new issue] ボタンを押して完了です。後ほど担当者が確認しコメントいたします。  
-  - <a href="https://github.com/SpriteStudio/SsKeyBindingEditor/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
+  - <a href="https://github.com/SpriteStudio/SsKeyBindingEditorV6/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
 ![New Issueボタン](https://raw.githubusercontent.com/wiki/SpriteStudio/SpriteStudio5-SDK/image/newissue.png)
 
 - 再現データの添付が必要な場合  
