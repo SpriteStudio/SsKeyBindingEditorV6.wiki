@@ -1,6 +1,6 @@
 ========================================================
 
-# SsKeyBindingEditorV6 v1.1.0.0
+# SsKeyBindingEditorV6 v1.1.2.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -29,11 +29,11 @@ Ver.1.1.0以前（Ver.1.0.1、Ver.1.0.0）のバージョンをインストー�
 
 ## <a name="behavior">動作を確認している環境  
 - 対応しているSpriteStudioのバージョン  
-    - Ver.6.2.2
+    - Ver.6.4.0
 
 - 動作を確認しているOSのバージョン  
     - Windows版	：Windows 10  
-    - Mac版	：Sierra(10.12) High Sierra(10.13)
+    - Mac版	：Mojave(10.14), High Sierra(10.13), Sierra(10.12), 
 
 ## <a name="procedure">使い方  
 [OPTPiX Help Center - SsKeyBindingEditorV6　ショートカットキーを編集](http://www.webtech.co.jp/help/ja/spritestudio/guide/tool/sskeybindingeditorv6/)を参照してください。  
