@@ -1,6 +1,6 @@
 ========================================================
 
-# SsKeyBindingEditorV6 v1.1.2.0
+# SsKeyBindingEditorV6 v1.1.3.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -29,7 +29,7 @@ Ver.1.1.0以前（Ver.1.0.1、Ver.1.0.0）のバージョンをインストー�
 
 ## <a name="behavior">動作を確認している環境  
 - 対応しているSpriteStudioのバージョン  
-    - Ver.6.4.0
+    - Ver.6.6.0
 
 - 動作を確認しているOSのバージョン  
     - Windows版	：Windows 10  
